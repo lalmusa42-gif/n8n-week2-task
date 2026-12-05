@@ -636,7 +636,7 @@ n8n-week2-task/
 
 ## 16. 👤 Author
 
-**Name:** _Your Name Here_
+**Name:** Muhammad Musa
 **Role:** Intern, CODIORA HOUSE (PRIVATE) LIMITED
 **Task:** Task 26 (Intermediate) – Customer Inquiry Workflow with Human Review (Week 2)
 
